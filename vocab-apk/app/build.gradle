@@ -1,21 +1,3 @@
 plugins {
-    id 'com.android.application'
-}
-
-android {
-    namespace 'com.example.vocabapk'
-    compileSdk 34
-
-    defaultConfig {
-        applicationId 'com.example.vocabapk'
-        minSdk 24
-        targetSdk 34
-        versionCode 1
-        versionName '1.0'
-    }
-}
-
-repositories {
-    google()
-    mavenCentral()
+    id 'com.android.application' version '8.1.4' apply false
 }
